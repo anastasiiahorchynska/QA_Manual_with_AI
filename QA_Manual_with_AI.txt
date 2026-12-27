@@ -1,1 +1,2 @@
 QA_Manual_with_AI
+Hello, I am learning Git!
